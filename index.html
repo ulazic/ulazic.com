@@ -1,0 +1,1126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Film and TV Producer based in Belgrade, Serbia. Feature films, television, commercials, events and international production.">
+  <meta name="author" content="Film & TV Producer">
+
+  <title>Film & TV Producer | Belgrade</title>
+
+  <style>
+    :root {
+      --background: #f4f3ef;
+      --text: #111111;
+      --muted: #6d6a64;
+      --border: #d8d5ce;
+      --accent: #a7191f;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.5;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1180px, calc(100% - 64px));
+      margin: 0 auto;
+    }
+
+    /* HERO */
+
+    .hero {
+      min-height: 88vh;
+      display: flex;
+      align-items: flex-end;
+      padding: 70px 0 80px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .eyebrow {
+      margin-bottom: 28px;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0 0 45px;
+      font-size: clamp(64px, 11vw, 150px);
+      line-height: 0.84;
+      letter-spacing: -0.065em;
+      font-weight: 700;
+    }
+
+    .hero-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 40px;
+    }
+
+    .hero-role {
+      max-width: 700px;
+      font-size: clamp(22px, 3vw, 38px);
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+    }
+
+    .hero-contact {
+      color: var(--muted);
+      font-size: 15px;
+      white-space: nowrap;
+    }
+
+    /* NAVIGATION */
+
+    .navigation {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 1px solid var(--border);
+      background: rgba(244, 243, 239, 0.94);
+      backdrop-filter: blur(10px);
+    }
+
+    .navigation .container {
+      display: flex;
+      justify-content: space-between;
+      gap: 25px;
+      overflow-x: auto;
+    }
+
+    .navigation a {
+      padding: 16px 0;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      transition: color 0.2s ease;
+    }
+
+    .navigation a:hover {
+      color: var(--text);
+    }
+
+    /* SECTIONS */
+
+    section {
+      padding: 105px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-heading {
+      display: grid;
+      grid-template-columns: 1fr 3fr;
+      gap: 40px;
+      margin-bottom: 60px;
+    }
+
+    .section-number {
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.15em;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: clamp(44px, 6vw, 80px);
+      line-height: 0.92;
+      letter-spacing: -0.055em;
+      font-weight: 700;
+    }
+
+    /* PROJECTS */
+
+    .project {
+      display: grid;
+      grid-template-columns: 130px 1fr 180px;
+      gap: 30px;
+      padding: 21px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .project:last-child {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .project-year {
+      color: var(--muted);
+      font-size: 14px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .project-title {
+      margin-bottom: 4px;
+      font-size: 18px;
+      font-weight: 600;
+    }
+
+    .project-description {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .project-location {
+      color: var(--muted);
+      font-size: 13px;
+      text-align: right;
+    }
+
+    /* FEATURE STAT */
+
+    .large-number {
+      margin-bottom: 20px;
+      font-size: clamp(60px, 10vw, 130px);
+      line-height: 0.9;
+      letter-spacing: -0.065em;
+    }
+
+    .lead {
+      max-width: 920px;
+      margin: 0;
+      font-size: clamp(22px, 3vw, 38px);
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 40px;
+    }
+
+    .tag {
+      padding: 9px 14px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    /* COLUMNS */
+
+    .columns {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+    }
+
+    .columns h3 {
+      margin: 0 0 25px;
+      font-size: 20px;
+      font-weight: 600;
+    }
+
+    .list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .list li {
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .list strong {
+      display: block;
+      font-size: 15px;
+    }
+
+    .list span {
+      display: block;
+      margin-top: 2px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    /* FOOTER */
+
+    footer {
+      padding: 100px 0 45px;
+    }
+
+    .footer-heading {
+      margin-bottom: 50px;
+      font-size: clamp(48px, 7vw, 95px);
+      line-height: 0.9;
+      letter-spacing: -0.06em;
+    }
+
+    .footer-contact {
+      font-size: 21px;
+      line-height: 1.5;
+    }
+
+    .footer-contact a:hover {
+      text-decoration: underline;
+    }
+
+    .copyright {
+      margin-top: 80px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    /* MOBILE */
+
+    @media (max-width: 700px) {
+
+      .container {
+        width: min(100% - 40px, 1180px);
+      }
+
+      .hero {
+        min-height: 80vh;
+        padding: 55px 0;
+      }
+
+      h1 {
+        margin-bottom: 35px;
+        font-size: clamp(55px, 18vw, 100px);
+      }
+
+      .hero-bottom {
+        display: block;
+      }
+
+      .hero-contact {
+        margin-top: 25px;
+      }
+
+      section {
+        padding: 70px 0;
+      }
+
+      .section-heading {
+        display: block;
+        margin-bottom: 40px;
+      }
+
+      .section-number {
+        margin-bottom: 20px;
+      }
+
+      .project {
+        grid-template-columns: 65px 1fr;
+        gap: 8px 18px;
+      }
+
+      .project-location {
+        grid-column: 2;
+        text-align: left;
+      }
+
+      .columns {
+        display: block;
+      }
+
+      .columns > div + div {
+        margin-top: 55px;
+      }
+
+      .navigation .container {
+        justify-content: flex-start;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- =========================
+       HERO
+  ========================== -->
+
+  <header class="hero" id="top">
+    <div class="container">
+
+      <div class="eyebrow">
+        Belgrade, Serbia · 1995—2026
+      </div>
+
+      <h1>
+        FILM<br>
+        &amp; TV<br>
+        PRODUCER
+      </h1>
+
+      <div class="hero-bottom">
+
+        <div class="hero-role">
+          Production · Film · Television · Commercials · Events
+        </div>
+
+        <div class="hero-contact">
+          +381 64 131 5151
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+
+  <!-- =========================
+       NAVIGATION
+  ========================== -->
+
+  <nav class="navigation">
+    <div class="container">
+
+      <a href="#film">Film</a>
+      <a href="#tv">TV / Internet</a>
+      <a href="#commercials">Commercials</a>
+      <a href="#clients">Clients</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+
+    </div>
+  </nav>
+
+
+  <main>
+
+    <!-- =========================
+         FEATURE FILMS
+    ========================== -->
+
+    <section id="film">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <div class="section-number">
+            01 / FEATURE FILMS
+          </div>
+
+          <h2>
+            Feature<br>
+            Films
+          </h2>
+
+        </div>
+
+
+        <div class="project">
+
+          <div class="project-year">2024</div>
+
+          <div>
+            <div class="project-title">Harvest</div>
+            <div class="project-description">
+              Line Producer · Director Paul Kampf
+            </div>
+          </div>
+
+          <div class="project-location">
+            Belgrade
+          </div>
+
+        </div>
+
+
+        <div class="project">
+
+          <div class="project-year">2024</div>
+
+          <div>
+            <div class="project-title">It All Ends Here</div>
+            <div class="project-description">
+              Line Producer · Director Rajko Grlić
+            </div>
+          </div>
+
+          <div class="project-location">
+            Croatia
+          </div>
+
+        </div>
+
+
+        <div class="project">
+
+          <div class="project-year">2018–2019</div>
+
+          <div>
+            <div class="project-title">Living Man</div>
+            <div class="project-description">
+              Producer · Director Oleg Novković
+            </div>
+          </div>
+
+          <div class="project-location">
+            Belgrade
+          </div>
+
+        </div>
+
+
+        <div class="project">
+
+          <div class="project-year">2018</div>
+
+          <div>
+            <div class="project-title">Stitches</div>
+            <div class="project-description">
+              Executive Producer · Director Miroslav Terzić
+            </div>
+          </div>
+
+          <div class="project-location">
+            Belgrade
+          </div>
+
+        </div>
+
+
+        <div class="project">
+
+          <div class="project-year">2018</div>
+
+          <div>
+            <div class="project-title">From Love</div>
+            <div class="project-description">
+              Line Producer · Director Nenad Miković
+            </div>
+          </div>
+
+          <div class="project-location">
+            Belgrade
+          </div>
+
+        </div>
+
+
+        <div class="project">
+
+          <div class="project-year">2014</div>
+
+          <div>
+            <div class="project-title">Others</div>
+            <div class="project-description">
+              Line Producer · Director Oleg Novković
+            </div>
+          </div>
+
+          <div class="project-location">
+            Belgrade
+          </div>
+
+        </div>
+
+
+        <div class="project">
+
+          <div class="project-year">2009</div>
+
+          <div>
+            <div class="project-title">White, White World</div>
+            <div class="project-description">
+              Line Producer · Director Oleg Novković
+            </div>
+          </div>
+
+          <div class="project-location">
+            Belgrade
+          </div>
+
+        </div>
+
+
+        <div class="project">
+
+          <div class="project-year">2006</div>
+
+          <div>
+            <div class="project-title">Huddersfield</div>
+            <div class="project-description">
+              Production Manager · Director Ivan Živković
+            </div>
+          </div>
+
+          <div class="project-location">
+            Belgrade
+          </div>
+
+        </div>
+
+
+        <div class="project">
+
+          <div class="project-year">2000</div>
+
+          <div>
+            <div class="project-title">Absolute Hundred</div>
+            <div class="project-description">
+              Assistant Line Producer · Director Srdan Golubović
+            </div>
+          </div>
+
+          <div class="project-location">
+            Belgrade
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =========================
+         TV / INTERNET
+    ========================== -->
+
+    <section id="tv">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <div class="section-number">
+            02 / TELEVISION &amp; INTERNET
+          </div>
+
+          <h2>
+            TV &amp;<br>
+            Internet
+          </h2>
+
+        </div>
+
+
+        <div class="project">
+          <div class="project-year">2025</div>
+          <div>
+            <div class="project-title">Constantine's Crossing 2</div>
+            <div class="project-description">Line Producer · TV Series</div>
+          </div>
+          <div class="project-location">Serbia</div>
+        </div>
+
+
+        <div class="project">
+          <div class="project-year">2023</div>
+          <div>
+            <div class="project-title">Underneath 3</div>
+            <div class="project-description">Line Producer · TV Series</div>
+          </div>
+          <div class="project-location"></div>
+        </div>
+
+
+        <div class="project">
+          <div class="project-year">2023</div>
+          <div>
+            <div class="project-title">Black Wedding 2</div>
+            <div class="project-description">Production Manager · TV Series</div>
+          </div>
+          <div class="project-location"></div>
+        </div>
+
+
+        <div class="project">
+          <div class="project-year">2022</div>
+          <div>
+            <div class="project-title">Al Je Lep Ovaj Svet</div>
+            <div class="project-description">Production Manager · TV Film</div>
+          </div>
+          <div class="project-location"></div>
+        </div>
+
+
+        <div class="project">
+          <div class="project-year">2021</div>
+          <div>
+            <div class="project-title">Šetnja sa Lavom</div>
+            <div class="project-description">Production Manager · TV Series</div>
+          </div>
+          <div class="project-location"></div>
+        </div>
+
+
+        <div class="project">
+          <div class="project-year">2021</div>
+          <div>
+            <div class="project-title">Underneath 2</div>
+            <div class="project-description">Line Producer · TV Series</div>
+          </div>
+          <div class="project-location"></div>
+        </div>
+
+
+        <div class="project">
+          <div class="project-year">2020</div>
+          <div>
+            <div class="project-title">Black Wedding</div>
+            <div class="project-description">Production Manager · TV Series</div>
+          </div>
+          <div class="project-location"></div>
+        </div>
+
+
+        <div class="project">
+          <div class="project-year">2019</div>
+          <div>
+            <div class="project-title">Tycoon</div>
+            <div class="project-description">Production Manager · TV Series</div>
+          </div>
+          <div class="project-location"></div>
+        </div>
+
+
+        <div class="project">
+          <div class="project-year">2015</div>
+          <div>
+            <div class="project-title">burn Residency 2015</div>
+            <div class="project-description">
+              Executive Producer · Web and TV Series
+            </div>
+          </div>
+          <div class="project-location"></div>
+        </div>
+
+
+        <div class="project">
+          <div class="project-year">2014</div>
+          <div>
+            <div class="project-title">burn Residency 2014</div>
+            <div class="project-description">
+              Executive Producer · Web and TV Series
+            </div>
+          </div>
+          <div class="project-location"></div>
+        </div>
+
+
+        <div class="project">
+          <div class="project-year">2013</div>
+          <div>
+            <div class="project-title">#Just Saying</div>
+            <div class="project-description">
+              Production Manager · Satellite Award 2013 · Webby Awards Honoree · Rockie Award Nomination
+            </div>
+          </div>
+          <div class="project-location"></div>
+        </div>
+
+
+        <div class="project">
+          <div class="project-year">2012</div>
+          <div>
+            <div class="project-title">Survivor — Costa Rica VIP</div>
+            <div class="project-description">
+              Executive Producer · TV Reality Show
+            </div>
+          </div>
+          <div class="project-location"></div>
+        </div>
+
+
+        <div class="project">
+          <div class="project-year">2011</div>
+          <div>
+            <div class="project-title">Budva na pjenu od mora</div>
+            <div class="project-description">
+              Executive Producer · TV Series
+            </div>
+          </div>
+          <div class="project-location"></div>
+        </div>
+
+
+        <div class="project">
+          <div class="project-year">2010</div>
+          <div>
+            <div class="project-title">Survivor Serbia VIP</div>
+            <div class="project-description">
+              Executive Producer · TV Reality Show
+            </div>
+          </div>
+          <div class="project-location"></div>
+        </div>
+
+
+        <div class="project">
+          <div class="project-year">2010</div>
+          <div>
+            <div class="project-title">Moja desna ruka</div>
+            <div class="project-description">
+              Executive Producer · TV Reality Show
+            </div>
+          </div>
+          <div class="project-location"></div>
+        </div>
+
+
+        <div class="project">
+          <div class="project-year">2009</div>
+          <div>
+            <div class="project-title">Hitna pomoć</div>
+            <div class="project-description">
+              Executive Producer · TV Series · Ambulance
+            </div>
+          </div>
+          <div class="project-location"></div>
+        </div>
+
+
+        <div class="project">
+          <div class="project-year">2009</div>
+          <div>
+            <div class="project-title">Survivor Serbia — Philippines</div>
+            <div class="project-description">
+              Executive Producer
+            </div>
+          </div>
+          <div class="project-location"></div>
+        </div>
+
+
+        <div class="project">
+          <div class="project-year">2008</div>
+          <div>
+            <div class="project-title">Survivor Serbia — Panama</div>
+            <div class="project-description">
+              Executive Producer
+            </div>
+          </div>
+          <div class="project-location"></div>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =========================
+         COMMERCIALS & EVENTS
+    ========================== -->
+
+    <section id="commercials">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <div class="section-number">
+            03 / COMMERCIALS &amp; EVENTS
+          </div>
+
+          <h2>
+            300+<br>
+            Productions
+          </h2>
+
+        </div>
+
+
+        <div class="large-number">
+          2000—2026
+        </div>
+
+        <p class="lead">
+          Freelance producer for TV commercials, events and music videos,
+          working with agencies, production companies and international clients.
+        </p>
+
+
+        <div class="tags">
+          <span class="tag">TVC</span>
+          <span class="tag">Music Videos</span>
+          <span class="tag">Events</span>
+          <span class="tag">Line Production</span>
+          <span class="tag">Production Management</span>
+          <span class="tag">Executive Production</span>
+        </div>
+
+
+        <div class="project" style="margin-top: 80px;">
+
+          <div class="project-year">
+            2007
+          </div>
+
+          <div>
+            <div class="project-title">
+              Rolling Stones — European Tour
+            </div>
+
+            <div class="project-description">
+              Stage Manager
+            </div>
+          </div>
+
+          <div class="project-location">
+            Budva · Belgrade
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =========================
+         CLIENTS
+    ========================== -->
+
+    <section id="clients">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <div class="section-number">
+            04 / SELECTED NETWORK
+          </div>
+
+          <h2>
+            Clients &amp;<br>
+            Partners
+          </h2>
+
+        </div>
+
+
+        <div class="columns">
+
+          <div>
+
+            <h3>Selected Clients</h3>
+
+            <ul class="list">
+
+              <li>Coca-Cola</li>
+              <li>Amstel</li>
+              <li>Playboy</li>
+              <li>Nestlé</li>
+              <li>Sinalco</li>
+              <li>Philip Morris</li>
+              <li>Telekom Srbija</li>
+              <li>Societe Generale Bank</li>
+              <li>Carlsberg</li>
+              <li>Jelen Brewery</li>
+              <li>Wiener Städtische</li>
+              <li>U.S. Steel Serbia</li>
+              <li>Telenor</li>
+              <li>Samsung</li>
+              <li>Western Union</li>
+              <li>Targobank</li>
+              <li>Geberit</li>
+              <li>Speedo</li>
+              <li>Jaguar</li>
+              <li>Deutsche Telekom</li>
+              <li>Opel</li>
+              <li>KIA</li>
+              <li>NIVEA</li>
+              <li>Lexus</li>
+              <li>B-win</li>
+              <li>Wrangler</li>
+              <li>Bentley</li>
+              <li>X-Box</li>
+              <li>Pepsi</li>
+              <li>Hyundai</li>
+              <li>VW ID</li>
+
+            </ul>
+
+          </div>
+
+
+          <div>
+
+            <h3>Agencies &amp; Productions</h3>
+
+            <ul class="list">
+
+              <li>McCann</li>
+              <li>New Moment</li>
+              <li>Ovation</li>
+              <li>Fullhouse Ogilvy</li>
+              <li>Grey</li>
+              <li>NOA</li>
+              <li>Marsh</li>
+              <li>Blekbuk</li>
+              <li>Tuna Icon</li>
+              <li>Vision Team</li>
+              <li>Tunafish Studio</li>
+              <li>Iconoclast</li>
+              <li>Academy Films</li>
+              <li>Markenfilm</li>
+              <li>Anonymous Content</li>
+
+            </ul>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =========================
+         EDUCATION
+    ========================== -->
+
+    <section id="education">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <div class="section-number">
+            05 / BACKGROUND
+          </div>
+
+          <h2>
+            Education &amp;<br>
+            Skills
+          </h2>
+
+        </div>
+
+
+        <div class="columns">
+
+          <div>
+
+            <ul class="list">
+
+              <li>
+                <strong>
+                  MFA — Academy of Dramatic Arts in Belgrade
+                </strong>
+                <span>
+                  Film and TV Production · 1995–1999
+                </span>
+              </li>
+
+              <li>
+                <strong>
+                  II Economic School
+                </strong>
+                <span>
+                  1990–1994
+                </span>
+              </li>
+
+              <li>
+                <strong>
+                  Languages
+                </strong>
+                <span>
+                  Fluent in English and Serbian
+                </span>
+              </li>
+
+            </ul>
+
+          </div>
+
+
+          <div>
+
+            <ul class="list">
+
+              <li>
+                <strong>MS Office</strong>
+              </li>
+
+              <li>
+                <strong>Final Cut Pro</strong>
+              </li>
+
+              <li>
+                <strong>Photoshop</strong>
+              </li>
+
+              <li>
+                <strong>Movie Magic</strong>
+              </li>
+
+              <li>
+                <strong>
+                  Former Chairman of the Board
+                </strong>
+                <span>
+                  Dom omladine Belgrade
+                </span>
+              </li>
+
+            </ul>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- =========================
+       CONTACT
+  ========================== -->
+
+  <footer id="contact">
+
+    <div class="container">
+
+      <div class="eyebrow">
+        06 / CONTACT
+      </div>
+
+      <div class="footer-heading">
+        LET'S MAKE<br>
+        SOMETHING.
+      </div>
+
+      <div class="footer-contact">
+        Belgrade, Serbia<br>
+        <a href="tel:+381641315151">
+          +381 64 131 5151
+        </a>
+      </div>
+
+      <div class="copyright">
+        © 2026 · ulazic.com
+      </div>
+
+    </div>
+
+  </footer>
+
+</body>
+</html>
